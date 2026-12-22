@@ -13,6 +13,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.example.zabitadenetim.data.ApiClient
 import com.example.zabitadenetim.presentation.TrafficInspectionViewModel
 
 import androidx.compose.foundation.horizontalScroll
@@ -492,7 +493,7 @@ fun TrafficInspectionDetailScreen(
                                 //31.08.2026
                                 // backend tarafından dönen relative fotoğraf URL'sini tam URL'ye çevir
                                 val fullPhotoUrl =
-                                    "http://10.0.2.2:8000${photo.photoUrl}"
+                                    ApiClient.BASE_URL.trimEnd('/') + photo.photoUrl
 
                                 AsyncImage(
                                     model = fullPhotoUrl,

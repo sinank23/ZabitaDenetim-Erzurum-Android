@@ -132,7 +132,7 @@ fun NewTrafficInspectionScreen(
     ) { uris ->
 
         if (uris.isNotEmpty()) {
-            selectedImageUris = uris
+            selectedImageUris = (selectedImageUris + uris).distinct()
         }
 
     }

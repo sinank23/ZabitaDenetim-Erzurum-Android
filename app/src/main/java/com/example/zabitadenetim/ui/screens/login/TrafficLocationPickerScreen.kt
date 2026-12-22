@@ -39,8 +39,8 @@ fun TrafficLocationPickerScreen(
     //26.08.2026
     // Harita açıldığında kullanılacak başlangıç konumu
     val initialPosition = LatLng(
-        initialLatitude ?: 37.0662,
-        initialLongitude ?: 37.3833
+        initialLatitude ?: 39.9055,
+        initialLongitude ?: 41.2658
     )
 
     val context = LocalContext.current

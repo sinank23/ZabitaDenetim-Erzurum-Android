@@ -279,18 +279,10 @@ fun LoginScreen(
 //03.09.2026
 // giriş ekranının alt kısmında kurumsal bilgi göstermek için
         Text(
-            text = "Gaziantep Büyükşehir Belediyesi",
+            text = "Erzurum Büyükşehir Belediyesi",
             style = MaterialTheme.typography.bodyMedium,
             fontWeight = FontWeight.SemiBold,
             color = MaterialTheme.colorScheme.primary
-        )
-
-        Spacer(modifier = Modifier.height(4.dp))
-
-        Text(
-            text = "Bilgi İşlem Daire Başkanlığı",
-            style = MaterialTheme.typography.bodySmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant
         )
     }
 }

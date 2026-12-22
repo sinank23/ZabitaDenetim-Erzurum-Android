@@ -502,7 +502,7 @@ fun InspectionDetailScreen(
                 // yeniden deneme butonu
                 if(
                     inspection.aiSummary.isNullOrBlank() ||
-                    inspection.status == "AI Analizi bekleniyor"
+                    inspection.status == "AI Analizi Bekliyor"
                 ) {
                     Spacer(modifier = Modifier.height(12.dp))
 
