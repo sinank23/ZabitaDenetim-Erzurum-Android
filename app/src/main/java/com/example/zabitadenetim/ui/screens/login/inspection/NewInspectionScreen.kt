@@ -252,7 +252,7 @@ fun NewInspectionScreen(onNavigateBack: () -> Unit) {
         contract = ActivityResultContracts.PickMultipleVisualMedia(maxItems = 5)
     ) { uris ->
         if (uris.isNotEmpty()) {
-            selectedImageUris = uris
+            selectedImageUris = (selectedImageUris + uris).distinct()
         }
     }
 
